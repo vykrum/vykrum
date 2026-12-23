@@ -55,6 +55,11 @@ I explore computational methods for representing, generating, and analysing arch
 
 <div align="center">
 
-[H Y W E](https://hywe.in) · [Testing Waters](https://www.testingwaters.net) · [ORCID](https://orcid.org/0009-0000-2438-7308) · [LinkedIn](https://www.linkedin.com/in/vikramsubbaiah/)
+  <a href="https://orcid.org/0009-0000-2438-7308">
+    <img src="https://img.shields.io/badge/ORCID-0009--0000--2438--7308-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" />
+  </a>
+  <a href="https://www.linkedin.com/in/vikramsubbaiah/">
+    <img src="https://img.shields.io/badge/LINKEDIN-VIKRAM%20SUBBAIAH-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 
 </div>

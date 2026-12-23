@@ -58,6 +58,9 @@ I explore computational methods for representing, generating, and analysing arch
   <a href="https://orcid.org/0009-0000-2438-7308">
     <img src="https://img.shields.io/badge/ORCID-0009--0000--2438--7308-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" />
   </a>
+  <a href="https://zenodo.org/records/25458227">
+    <img src="https://img.shields.io/badge/ZENODO-HYWE%20DATASET-024CAF?style=for-the-badge&logo=zenodo&logoColor=white" alt="Zenodo" />
+  </a>
   <a href="https://www.linkedin.com/in/vikramsubbaiah/">
     <img src="https://img.shields.io/badge/LINKEDIN-VIKRAM%20SUBBAIAH-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
